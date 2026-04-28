@@ -1,0 +1,62 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f5f5f5;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+/* Estilos gerais para imagens */
+.img-preview {
+    display: inline-block;
+    margin: auto;
+    height: 0;
+    border-radius: 9px; /* Bordas arredondadas */
+  }
+  
+.img-roupa {
+  width: 500px; /* Largura específica para a primeira imagem */
+  height: 700px; /* Mantém a proporção */
+  margin: 10px auto;
+  display: flex;
+}
+
+
+.stars {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.stars span {
+  color: lightgray;
+  transition: color 0.3s;
+}
+
+.stars span.selected {
+  color: gold;
+}
+
+canvas {
+  margin-top: 30px;
+}
+
+.summary {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.comparison {
+  margin-top: 30px;
+  text-align: center;
+}

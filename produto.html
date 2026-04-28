@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <style>
+    h1 {
+       text-align: center;
+    }
+    h2 {
+      text-align: center;
+    }
+    h3 {
+      text-align: center;
+    }
+  </style>
+  <meta charset="UTF-8">
+  <title>Avaliação de Roupas</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="produto.css">
+  <script src="produto.js" defer></script>
+</head>
+<body>
+  <h1>Avaliação de Roupas</h1>
+  <!-- Avaliação da primeira peça -->
+  <div class="container">
+    <h2>Blusa Laise-Manga Bufante OFF - DOCE MARIA</h2>
+    <div>
+      <img src="https://qvestido.fbitsstatic.net/img/p/blusa-laise-manga-bufante-off-doce-maria-78828/299229-1.jpg?w=630&h=930&v=no-change&qs=ignore" alt="Roupa 1" class="img-preview img-roupa">
+    </div>
+    <div class="stars" id="starRating1">
+      <span data-value="1">&#9733;</span>
+      <span data-value="2">&#9733;</span>
+      <span data-value="3">&#9733;</span>
+      <span data-value="4">&#9733;</span>
+      <span data-value="5">&#9733;</span>
+    </div>
+    <div class="summary">
+      Média: <span id="media1">-</span> ★ | Total de votos: <span id="totalVotos1">0</span>
+    </div>
+    <canvas id="feedbackChart1" width="400" height="200"></canvas>
+  </div>
+
+  <!-- Avaliação da segunda peça -->
+  <div class="container">
+    <h2>Vestido de Alça-Estampado Folha </h2>
+    <div>
+      <img src="https://http2.mlstatic.com/D_NQ_NP_611662-MLB80431113069_112024-O-vestido-de-alca-estampado-folha-de-renda-r337126-farm.webp" alt="Roupa 2" class="img-preview img-roupa">
+    </div>
+    <div class="stars" id="starRating2">
+      <span data-value="1">&#9733;</span>
+      <span data-value="2">&#9733;</span>
+      <span data-value="3">&#9733;</span>
+      <span data-value="4">&#9733;</span>
+      <span data-value="5">&#9733;</span>
+    </div>
+    <div class="summary">
+      Média: <span id="media2">-</span> ★ | Total de votos: <span id="totalVotos2">0</span>
+    </div>
+    <canvas id="feedbackChart2" width="400" height="200"></canvas>
+  </div>
+
+  <!-- Avaliação da terceira peça -->
+  <div class="container">
+    <h2>Saia Lápis-Com fenda lateral</h2>
+    <div>
+      <img src="https://img.ltwebstatic.com/images3_pi/2024/08/01/74/1722496977f5270c67e11d667dbef6414ea1784f29_thumbnail_405x552.jpg"="Roupa 3" class="img-preview img-roupa">
+    </div>
+    <div class="stars" id="starRating3">
+      <span data-value="1">&#9733;</span>
+      <span data-value="2">&#9733;</span>
+      <span data-value="3">&#9733;</span>
+      <span data-value="4">&#9733;</span>
+      <span data-value="5">&#9733;</span>
+    </div>
+    <div class="summary">
+      Média: <span id="media3">-</span> ★ | Total de votos: <span id="totalVotos3">0</span>
+    </div>
+    <canvas id="feedbackChart3" width="400" height="200"></canvas>
+  </div>
+
+  <!-- Comparação final -->
+  <div class="comparison">
+    <h2>Comparação Final</h2>
+    <p>Roupa com maior média: <span id="melhorRoupa">-</span></p>
+  </div>
+</body>
+</html>
